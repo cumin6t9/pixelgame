@@ -1,42 +1,54 @@
 # pixelgame — Fox Game
 
-Open-world 2D pixel-art sandbox prototype built with Godot 4.7.2 and
-GDScript. The player is an adult blue fox (180 cm; identity, proportions,
-palette, and outfit locked in `docs/character/stage-01-spec.md`):
-exploration, survival, jobs, economy, growth, potions, NPCs, housing,
-combat, and the SCP-686 condition. The primary design source of truth is
-`docs/design/game_mechanics_design_notes.md`.
+[![CI](https://github.com/cumin6t9/pixelgame/actions/workflows/ci.yml/badge.svg)](https://github.com/cumin6t9/pixelgame/actions/workflows/ci.yml)
+[![Licence: CC BY-SA 3.0](https://img.shields.io/badge/licence-CC%20BY--SA%203.0-blue.svg)](LICENSE)
+[![Godot 4.7.2](https://img.shields.io/badge/Godot-4.7.2-478cbf.svg)](https://godotengine.org/)
 
-**Status:** systems prototype with semantic placeholder visuals only
-(`ColorRect` / `Polygon2D` placeholders). Not yet human-playtested, no
-final pixel art, no playable demo. Gameplay logic lives in plain GDScript
-systems under `scripts/systems/` so art can be swapped later without
-rewriting gameplay. See `docs/STATUS.md` and `docs/ROADMAP.md`.
+**Open-world 2D pixel-art sandbox RPG prototype in Godot 4 / GDScript** —
+exploration, survival, jobs, economy, housing, combat, potions, growth,
+and the SCP-686 condition, played as an adult blue fox in a small town
+with procedurally seeded regions around it.
 
-**Content note:** suggestive themes and an adult protagonist in a bikini
-outfit; lactation and arousal appear as abstract status systems. No
-explicit content.
+> **Status: systems prototype, not yet human-playtested.** Gameplay logic
+> is implemented and headless-tested; visuals are semantic placeholders
+> (`ColorRect` / `Polygon2D`), there is no final pixel art and no playable
+> demo yet. See [`docs/STATUS.md`](docs/STATUS.md) and
+> [`docs/ROADMAP.md`](docs/ROADMAP.md).
+>
+> **Content note:** suggestive themes, adult protagonist; lactation and
+> arousal appear as abstract status systems. No explicit content.
 
-## Requirements
+## Features (implemented, headless-verified)
 
-- Godot **4.7.2 stable** (editor binary, headless-capable). Verify with
-  `godot --version`.
-- No other dependencies to run the game. The optional art tools under
-  `tools/` need Python/Pillow or Blender; see their README files.
+- Millbrook town + 5 seeded procedural regions + tunnel side-view
+- Movement, jump, interact, combat (attack/block), NPCs, housing/land
+- Survival (food/water/sleep), inventory/weight, per-job XP, economy
+- Growth, potions, status effects, SCP-686, medical/clinic, saves
+- Full status menu (**C**) and cheat/debug menu (**F1**)
+- Gameplay logic in plain GDScript systems under `scripts/systems/`, so
+  final art can be swapped in without rewriting gameplay
+- Pixel-art and Blender helper tools under `tools/`
 
-## Run
+The protagonist's identity, proportions, palette, and outfit are locked
+in [`docs/character/stage-01-spec.md`](docs/character/stage-01-spec.md);
+the primary design source of truth is
+[`docs/design/game_mechanics_design_notes.md`](docs/design/game_mechanics_design_notes.md).
 
-A fresh clone needs one headless import first so Godot generates its
-class cache:
+## Quickstart
+
+Requires Godot **4.7.2 stable** (verify with `godot --version`). No other
+dependencies to run the game; the optional art tools under `tools/` need
+Python/Pillow or Blender (see their README files).
 
 ```sh
-godot --headless --path . --import   # once, fresh clone only
+git clone https://github.com/cumin6t9/pixelgame.git
+cd pixelgame
+godot --headless --path . --import   # once, fresh clone: build class cache
 godot --path .                       # editor, then press F5 / Run
-# or headless smoke run (runs main scene briefly):
-godot --headless --path . --quit-after 5
 ```
 
-Main scene: `scenes/main.tscn`.
+Headless smoke run: `godot --headless --path . --quit-after 5`
+(main scene: `scenes/main.tscn`).
 
 ## Tests
 
@@ -48,20 +60,20 @@ godot --headless --path . scenes/test_suite.tscn
 The suite prints PASS/FAIL per check and a final tally, then quits.
 CI runs the same import + suite on every push and pull request.
 
-## Controls (defaults; registered at runtime by `GameState`)
+## Controls (defaults)
 
 | Action | Keys |
 |---|---|
 | Move | WASD / Arrow keys (diagonals allowed) |
-| Jump | Space (works everywhere; clears obstacles while airborne) |
+| Jump | Space |
 | Interact | E |
 | Attack | J / Left mouse |
 | Block | K / Right mouse |
 | Sleep | B (sleep where you stand — risky in the open) |
 | Inventory | Tab / I |
-| Status menu (vitals, attributes, body parts, conditions, SCP-686, jobs, housing, growth) | C |
+| Status menu | C |
 | Pause | Esc / P |
-| Cheat / debug menu (time, save/load, Items, Conditions, SCP-686, Events, Vitals, Teleport) | F1 |
+| Cheat / debug menu | F1 |
 | Save / Load slot 1 | F5 / F9 |
 
 ## Project layout
@@ -93,6 +105,20 @@ ASSET_PROVENANCE.md      Included/excluded asset provenance
 LICENSE, NOTICE          CC BY-SA 3.0 licence and attribution
 ```
 
+## Roadmap
+
+1. Human editor playtest (the main gate) — fix what it finds first.
+2. Sprite canvas/art-direction decision, approved Idle frame, palette
+   and animation coverage lock.
+3. Replace placeholder visuals after the art gate passes.
+4. Playable demo / export presets, verified on desktop.
+
+## Contributing
+
+Issues and pull requests are welcome — see
+[CONTRIBUTING.md](CONTRIBUTING.md). Good starting points are labelled
+[`good first issue`](https://github.com/cumin6t9/pixelgame/labels/good%20first%20issue).
+
 ## Licence and attribution
 
 This game is a derivative work based on
@@ -100,5 +126,6 @@ This game is a derivative work based on
 [SCP Wiki](https://scpwiki.com). In line with the
 [SCP Wiki licensing guide](https://scpwiki.com/licensing-guide), this
 work is released under the Creative Commons Attribution-ShareAlike 3.0
-Unported licence (CC BY-SA 3.0); see `LICENSE` for the full legal text
-and `NOTICE` for attribution details.
+Unported licence (CC BY-SA 3.0); see [`LICENSE`](LICENSE) for the full
+legal text and [`NOTICE`](NOTICE) for attribution details. Contributions
+are accepted under the same licence.
