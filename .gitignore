@@ -1,0 +1,18 @@
+# Godot 4
+.godot/
+*.import
+*.godot.imported
+export_presets.cfg
+# Editor / OS artefacts
+.DS_Store
+Thumbs.db
+*~
+# Local saves are user data, not project state (test saves may live here during dev)
+saves/
+# Godot export output
+build/
+tools/pixel/*.png
+tools/blender/output/
+tools/blender/*.blend
+__pycache__/
+*.pyc

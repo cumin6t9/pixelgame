@@ -1,0 +1,30 @@
+; Engine configuration file.
+; Fox Game — Godot 4.7 open-world pixel-art prototype.
+; Input actions are registered at runtime by scripts/autoload/game_state.gd
+; (avoids fragile serialized InputEvent objects in project.godot).
+
+config_version=5
+
+[application]
+
+config/name="Fox Game"
+config/description="Open-world pixel-art sandbox: exploration, survival, jobs, growth, potions, SCP-686. Prototype with semantic placeholder visuals."
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+
+[autoload]
+
+GameState="*res://scripts/autoload/game_state.gd"
+TimeManager="*res://scripts/autoload/time_manager.gd"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[rendering]
+
+textures/canvas_textures/default_texture_filter=0
+environment/defaults/default_clear_color=Color(0.09, 0.12, 0.16, 1)

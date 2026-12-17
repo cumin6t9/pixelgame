@@ -1,0 +1,158 @@
+{
+  "meta": {
+    "canvas": 96,
+    "palette": [
+      "#6B86F7",
+      "#93A7FD",
+      "#F9F3FD",
+      "#EBC7EB",
+      "#D75EA8",
+      "#7641AF",
+      "#6039A3"
+    ],
+    "version": "idle v0.1 blockout",
+    "route": "B hand-drawn keys, code-drawn grid"
+  },
+  "animations": {
+    "idle": {
+      "frames_per_direction": 4,
+      "directions": [
+        "Down",
+        "Up",
+        "Left",
+        "Right"
+      ],
+      "fps": 6
+    }
+  },
+  "frames": {
+    "idle_down_0": {
+      "x": 0,
+      "y": 0,
+      "w": 96,
+      "h": 96,
+      "direction": "Down",
+      "frame": 0
+    },
+    "idle_down_1": {
+      "x": 96,
+      "y": 0,
+      "w": 96,
+      "h": 96,
+      "direction": "Down",
+      "frame": 1
+    },
+    "idle_down_2": {
+      "x": 192,
+      "y": 0,
+      "w": 96,
+      "h": 96,
+      "direction": "Down",
+      "frame": 2
+    },
+    "idle_down_3": {
+      "x": 288,
+      "y": 0,
+      "w": 96,
+      "h": 96,
+      "direction": "Down",
+      "frame": 3
+    },
+    "idle_up_0": {
+      "x": 0,
+      "y": 96,
+      "w": 96,
+      "h": 96,
+      "direction": "Up",
+      "frame": 0
+    },
+    "idle_up_1": {
+      "x": 96,
+      "y": 96,
+      "w": 96,
+      "h": 96,
+      "direction": "Up",
+      "frame": 1
+    },
+    "idle_up_2": {
+      "x": 192,
+      "y": 96,
+      "w": 96,
+      "h": 96,
+      "direction": "Up",
+      "frame": 2
+    },
+    "idle_up_3": {
+      "x": 288,
+      "y": 96,
+      "w": 96,
+      "h": 96,
+      "direction": "Up",
+      "frame": 3
+    },
+    "idle_left_0": {
+      "x": 0,
+      "y": 192,
+      "w": 96,
+      "h": 96,
+      "direction": "Left",
+      "frame": 0
+    },
+    "idle_left_1": {
+      "x": 96,
+      "y": 192,
+      "w": 96,
+      "h": 96,
+      "direction": "Left",
+      "frame": 1
+    },
+    "idle_left_2": {
+      "x": 192,
+      "y": 192,
+      "w": 96,
+      "h": 96,
+      "direction": "Left",
+      "frame": 2
+    },
+    "idle_left_3": {
+      "x": 288,
+      "y": 192,
+      "w": 96,
+      "h": 96,
+      "direction": "Left",
+      "frame": 3
+    },
+    "idle_right_0": {
+      "x": 0,
+      "y": 288,
+      "w": 96,
+      "h": 96,
+      "direction": "Right",
+      "frame": 0
+    },
+    "idle_right_1": {
+      "x": 96,
+      "y": 288,
+      "w": 96,
+      "h": 96,
+      "direction": "Right",
+      "frame": 1
+    },
+    "idle_right_2": {
+      "x": 192,
+      "y": 288,
+      "w": 96,
+      "h": 96,
+      "direction": "Right",
+      "frame": 2
+    },
+    "idle_right_3": {
+      "x": 288,
+      "y": 288,
+      "w": 96,
+      "h": 96,
+      "direction": "Right",
+      "frame": 3
+    }
+  }
+}
